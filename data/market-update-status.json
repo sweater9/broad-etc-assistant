@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T01:38:39.614Z",
+  "generatedAt": "2026-12-01T08:42:15.158Z",
   "complete": true,
   "successful": true,
   "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -11,18 +11,18 @@
   "diagnostics": {
     "CSPX": {
       "status": "fresh",
-      "latestDate": "2026-11-27",
-      "observations": 2560
+      "latestDate": "2026-12-01",
+      "observations": 2562
     },
     "EIMI": {
       "status": "fresh",
-      "latestDate": "2026-11-27",
-      "observations": 2562
+      "latestDate": "2026-12-01",
+      "observations": 2564
     },
     "WSML": {
       "status": "fresh",
-      "latestDate": "2026-11-27",
-      "observations": 2192
+      "latestDate": "2026-12-01",
+      "observations": 2194
     }
   },
   "failures": []

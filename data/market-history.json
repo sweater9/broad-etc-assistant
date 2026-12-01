@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T01:38:39.614Z",
+  "generatedAt": "2026-12-01T08:42:15.158Z",
   "source": "Yahoo Finance history + Financial Times LSE USD closes",
   "sourceType": "server-side cached delayed market data",
   "instruments": {
@@ -27,10 +27,10 @@
       "symbol": "CSPX.L",
       "currency": "USD",
       "exchange": "LSE",
-      "latestDate": "2026-11-27",
-      "observations": 2560,
+      "latestDate": "2026-12-01",
+      "observations": 2562,
       "quality": {
-        "ageDays": 1,
+        "ageDays": 0,
         "jumps": 0
       },
       "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -10274,19 +10274,27 @@
         {
           "d": "2026-11-27",
           "p": 786.42
+        },
+        {
+          "d": "2026-11-30",
+          "p": 791.69
+        },
+        {
+          "d": "2026-12-01",
+          "p": 795.5
         }
       ],
-      "fetchedAt": "2026-11-28T01:38:39.614Z"
+      "fetchedAt": "2026-12-01T08:42:15.158Z"
     },
     "EIMI": {
       "ticker": "EIMI",
       "symbol": "EIMI.L",
       "currency": "USD",
       "exchange": "LSE",
-      "latestDate": "2026-11-27",
-      "observations": 2562,
+      "latestDate": "2026-12-01",
+      "observations": 2564,
       "quality": {
-        "ageDays": 1,
+        "ageDays": 0,
         "jumps": 0
       },
       "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -20538,19 +20546,27 @@
         {
           "d": "2026-11-27",
           "p": 47.54
+        },
+        {
+          "d": "2026-11-30",
+          "p": 48.89
+        },
+        {
+          "d": "2026-12-01",
+          "p": 49.37
         }
       ],
-      "fetchedAt": "2026-11-28T01:38:39.614Z"
+      "fetchedAt": "2026-12-01T08:42:15.158Z"
     },
     "WSML": {
       "ticker": "WSML",
       "symbol": "WSML.L",
       "currency": "USD",
       "exchange": "LSE",
-      "latestDate": "2026-11-27",
-      "observations": 2192,
+      "latestDate": "2026-12-01",
+      "observations": 2194,
       "quality": {
-        "ageDays": 1,
+        "ageDays": 0,
         "jumps": 0
       },
       "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -29322,9 +29338,17 @@
         {
           "d": "2026-11-27",
           "p": 9.97
+        },
+        {
+          "d": "2026-11-30",
+          "p": 9.97
+        },
+        {
+          "d": "2026-12-01",
+          "p": 10.04
         }
       ],
-      "fetchedAt": "2026-11-28T01:38:39.614Z"
+      "fetchedAt": "2026-12-01T08:42:15.158Z"
     }
   }
 }
