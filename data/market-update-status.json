@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T08:42:15.158Z",
+  "generatedAt": "2026-12-02T15:16:47.525Z",
   "complete": true,
-  "successful": true,
+  "successful": false,
   "source": "Yahoo Finance history + Financial Times LSE USD closes",
   "requiredInstruments": [
     "CSPX",
@@ -10,20 +10,25 @@
   ],
   "diagnostics": {
     "CSPX": {
-      "status": "fresh",
+      "status": "cached-fallback",
       "latestDate": "2026-12-01",
-      "observations": 2562
+      "observations": 2562,
+      "reason": "CSPX: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
     },
     "EIMI": {
-      "status": "fresh",
+      "status": "cached-fallback",
       "latestDate": "2026-12-01",
-      "observations": 2564
+      "observations": 2564,
+      "reason": "EIMI: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
     },
     "WSML": {
       "status": "fresh",
-      "latestDate": "2026-12-01",
-      "observations": 2194
+      "latestDate": "2026-12-02",
+      "observations": 2195
     }
   },
-  "failures": []
+  "failures": [
+    "CSPX: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes",
+    "EIMI: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
+  ]
 }
