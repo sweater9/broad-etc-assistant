@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:14:30.093Z",
+  "generatedAt": "2026-12-09T03:54:26.073Z",
   "source": "Yahoo Finance history + Financial Times LSE USD closes",
   "sourceType": "server-side cached delayed market data",
   "instruments": {
@@ -33,7 +33,7 @@
       "latestDate": "2026-12-01",
       "observations": 2562,
       "quality": {
-        "ageDays": 7,
+        "ageDays": 8,
         "jumps": 0
       },
       "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -10298,7 +10298,7 @@
       "latestDate": "2026-12-01",
       "observations": 2564,
       "quality": {
-        "ageDays": 7,
+        "ageDays": 8,
         "jumps": 0
       },
       "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -20568,8 +20568,8 @@
       "symbol": "WSML.L",
       "currency": "USD",
       "exchange": "LSE",
-      "latestDate": "2026-12-07",
-      "observations": 2198,
+      "latestDate": "2026-12-08",
+      "observations": 2199,
       "quality": {
         "ageDays": 1,
         "jumps": 0
@@ -29367,9 +29367,13 @@
         {
           "d": "2026-12-07",
           "p": 10.01
+        },
+        {
+          "d": "2026-12-08",
+          "p": 9.96
         }
       ],
-      "fetchedAt": "2026-12-08T06:14:30.093Z"
+      "fetchedAt": "2026-12-09T03:54:26.073Z"
     }
   }
 }
