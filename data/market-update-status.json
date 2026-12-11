@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:53:00.292Z",
+  "generatedAt": "2026-12-11T09:24:37.098Z",
   "complete": true,
   "successful": false,
   "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -23,8 +23,8 @@
     },
     "WSML": {
       "status": "fresh",
-      "latestDate": "2026-12-09",
-      "observations": 2200
+      "latestDate": "2026-12-11",
+      "observations": 2202
     }
   },
   "failures": [
