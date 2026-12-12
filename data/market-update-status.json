@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:24:37.098Z",
+  "generatedAt": "2026-12-12T09:53:45.359Z",
   "complete": true,
   "successful": false,
   "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -10,25 +10,27 @@
   ],
   "diagnostics": {
     "CSPX": {
-      "status": "cached-fallback",
+      "status": "stale-fallback",
       "latestDate": "2026-12-01",
       "observations": 2562,
       "reason": "CSPX: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
     },
     "EIMI": {
-      "status": "cached-fallback",
+      "status": "stale-fallback",
       "latestDate": "2026-12-01",
       "observations": 2564,
       "reason": "EIMI: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
     },
     "WSML": {
-      "status": "fresh",
+      "status": "cached-fallback",
       "latestDate": "2026-12-11",
-      "observations": 2202
+      "observations": 2202,
+      "reason": "WSML: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
     }
   },
   "failures": [
     "CSPX: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes",
-    "EIMI: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
+    "EIMI: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes",
+    "WSML: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
   ]
 }
