@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:26:24.421Z",
+  "generatedAt": "2026-12-18T22:24:29.876Z",
   "source": "Yahoo Finance history + Financial Times LSE USD closes",
   "sourceType": "server-side cached delayed market data",
   "instruments": {
@@ -34,7 +34,7 @@
       "latestDate": "2026-12-01",
       "observations": 2562,
       "quality": {
-        "ageDays": 16,
+        "ageDays": 17,
         "jumps": 0
       },
       "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -10299,7 +10299,7 @@
       "latestDate": "2026-12-01",
       "observations": 2564,
       "quality": {
-        "ageDays": 16,
+        "ageDays": 17,
         "jumps": 0
       },
       "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -20572,7 +20572,7 @@
       "latestDate": "2026-12-11",
       "observations": 2202,
       "quality": {
-        "ageDays": 6,
+        "ageDays": 7,
         "jumps": 0
       },
       "source": "Yahoo Finance history + Financial Times LSE USD closes",
