@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:24:29.876Z",
+  "generatedAt": "2026-12-22T00:58:25.599Z",
   "complete": true,
   "successful": false,
   "source": "Yahoo Finance history + Financial Times LSE USD closes",
@@ -22,7 +22,7 @@
       "reason": "EIMI: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
     },
     "WSML": {
-      "status": "cached-fallback",
+      "status": "stale-fallback",
       "latestDate": "2026-12-11",
       "observations": 2202,
       "reason": "WSML: Yahoo hosts exhausted — query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query1.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429 | query2.finance.yahoo.com HTTP 429; FT overlap disagrees with cached USD closes"
